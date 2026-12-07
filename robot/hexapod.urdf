@@ -183,13 +183,13 @@
   <link name="AR_coxa_link">
     <visual>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </collision>
@@ -233,7 +233,7 @@
     </visual>
     <visual name="XL">
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 -1.5708" xyz="0.139 0 0"/>
     </visual>
@@ -376,13 +376,13 @@
   <link name="BR_coxa_link">
     <visual>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </collision>
@@ -426,7 +426,7 @@
     </visual>
     <visual name="XL">
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 -1.5708" xyz="0.139 0 0"/>
     </visual>
@@ -569,13 +569,13 @@
   <link name="CR_coxa_link">
     <visual>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </collision>
@@ -619,7 +619,7 @@
     </visual>
     <visual name="XL">
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 -1.5708" xyz="0.139 0 0"/>
     </visual>
@@ -762,13 +762,13 @@
   <link name="CL_coxa_link">
     <visual>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </collision>
@@ -812,7 +812,7 @@
     </visual>
     <visual name="XL">
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 -1.5708" xyz="0.139 0 0"/>
     </visual>
@@ -955,13 +955,13 @@
   <link name="BL_coxa_link">
     <visual>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </collision>
@@ -1005,7 +1005,7 @@
     </visual>
     <visual name="XL">
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 -1.5708" xyz="0.139 0 0"/>
     </visual>
@@ -1148,13 +1148,13 @@
   <link name="AL_coxa_link">
     <visual>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </visual>
     <collision>
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 1.5708" xyz="0.012924999999999999 0 0"/>
     </collision>
@@ -1198,7 +1198,7 @@
     </visual>
     <visual name="XL">
       <geometry>
-        <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+        <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
       </geometry>
       <origin rpy="0 0 -1.5708" xyz="0.139 0 0"/>
     </visual>

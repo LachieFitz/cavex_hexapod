@@ -69,13 +69,13 @@
         <link name="${prefix}_coxa_link">
             <visual>
                 <geometry>
-                    <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+                    <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
                 </geometry>
                 <origin xyz="${coxaLength/2-top2axelA} 0 0" rpy="0 0 ${twoxl_yaw}"/>
             </visual>
             <collision>
                 <geometry>
-                    <mesh filename="package://cavex_hexapod/meshes/2XL-430.stl" scale="0.01 0.01 0.01"/>
+                    <mesh filename="package://cavex_hexapod/meshes/2XL430.stl" scale="0.01 0.01 0.01"/>
                 </geometry>
                 <origin xyz="${coxaLength/2-top2axelA} 0 0" rpy="0 0 ${twoxl_yaw}"/>
             </collision>
@@ -124,7 +124,7 @@
             </visual>
             <visual name="XL">
                 <geometry>
-                    <mesh filename="package://cavex_hexapod/meshes/XC-430.stl" scale="0.01 0.01 0.01"/>
+                    <mesh filename="package://cavex_hexapod/meshes/XC430.stl" scale="0.01 0.01 0.01"/>
                 </geometry>
                 <origin xyz="${axelB2axelC} 0 0" rpy="0 0 ${xl_yaw}"/>
             </visual>
