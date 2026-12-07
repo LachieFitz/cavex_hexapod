@@ -59,7 +59,8 @@
         <joint name="${prefix}_basem_joint" type="fixed">
             <parent link="bottom_plate"/>
             <child link="${prefix}_basem_link"/>
-            <origin xyz = "${bodyPlateRadius*cos(bodyPlateHexAngle/2+index*bodyPlateHexAngle)} ${bodyPlateRadius*sin(bodyPlateHexAngle/2+index*bodyPlateHexAngle)} ${bodyPlateOffset0/2}" rpy = "${basem_roll} ${basem_pitch} ${bodyPlateHexAngle/2+index*bodyPlateHexAngle+basem_yaw}"/>
+            <!-- Legs are placed CLOCKWISE (negative angle) from the front right, matching SHC leg_id order and ROS +y = left. -->
+            <origin xyz = "${bodyPlateRadius*cos(-(bodyPlateHexAngle/2+index*bodyPlateHexAngle))} ${bodyPlateRadius*sin(-(bodyPlateHexAngle/2+index*bodyPlateHexAngle))} ${bodyPlateOffset0/2}" rpy = "${basem_roll} ${basem_pitch} ${-(bodyPlateHexAngle/2+index*bodyPlateHexAngle)+basem_yaw}"/>
         </joint>
         
 	
